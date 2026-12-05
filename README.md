@@ -8,6 +8,7 @@ A Java arcade game where you jump over traffic cones and crates, slide under dro
 2. Under **Assets**, download `CurveRunner-v1.0.0.zip`.
 3. Extract the ZIP and open a terminal in the folder containing `CurveRunner.jar`.
 4. With **Java 11 or newer** installed, run:
+5. **[Download Curve Runner v1.0.0 (ZIP)](https://github.com/vritansh-jadav/Curve-runner/releases/download/v1.0.0/CurveRunner-v1.0.0.zip)**
 
    ```sh
    java -jar CurveRunner.jar
